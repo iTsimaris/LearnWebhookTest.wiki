@@ -1,2 +1,2 @@
 Welcome to the LearnWebhookTest wiki!
-Extra test text
+Back to previews state
